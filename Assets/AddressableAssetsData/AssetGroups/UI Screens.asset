@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: UI Screens
+  m_EditorClassIdentifier: 
+  m_GroupName: UI Screens
+  m_GUID: f46c4896a2f5e224face6a5c8ccf5a8a
+  m_SerializeEntries:
+  - m_GUID: a221561782b8f0042a9415bf9c2bc3de
+    m_Address: Farewell Dialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a345a4ff3dd74d84c8bfafcf21f78f85
+    m_Address: Pause Dialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3b2bab84fba3564b926e314a0fbe664
+    m_Address: Settings Privacy Page
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c46787762a5662f40acfe241b95f0735
+    m_Address: Delete My Data Confirmation Dialog
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cf1db0cf1d42367478a4ea76bcba309f
+    m_Address: Settings Main Page
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cbdd83b9f9398484dbf33df57726c27f, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d057404c0a9289141a7d0b3a06bca4d3, type: 2}
+    - {fileID: 11400000, guid: 1043cfcb3bc98d745bd5802bbfb216ed, type: 2}

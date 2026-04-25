@@ -1,0 +1,3324 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!181963792 &2655988077585873504
+Preset:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: PSDImporter
+  m_TargetType:
+    m_NativeTypeID: 2089858483
+    m_ManagedTypePPtr: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+    m_ManagedTypeFallback: 
+  m_Properties:
+  - target: {fileID: 0}
+    propertyPath: m_ExternalObjects.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_UserData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_AssetBundleName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_AssetBundleVariant
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_AlphaSource
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_MipMapMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_EnableMipMap
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_FadeOut
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_BorderMipMap
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_MipMapsPreserveCoverage
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_AlphaTestReferenceValue
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_MipMapFadeDistanceStart
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_MipMapFadeDistanceEnd
+    value: 3
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_ConvertToNormalMap
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_HeightScale
+    value: 0.25
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_NormalMapFilter
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_FlipGreenChannel
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_Swizzle
+    value: 50462976
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_IsReadable
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_StreamingMipmaps
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_StreamingMipmapsPriority
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_VTOnly
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_IgnoreMipmapLimit
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_NPOTScale
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_sRGBTexture
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpriteMode
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpriteExtrude
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpriteMeshType
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpritePivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpritePivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpritePixelsToUnits
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpriteBorder.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpriteBorder.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpriteBorder.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpriteBorder.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpriteGenerateFallbackPhysicsShape
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_GenerateCubemap
+    value: 6
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_CubemapConvolution
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SeamlessCubemap
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_AlphaIsTransparency
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SpriteTessellationDetail
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_TextureType
+    value: 8
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_TextureShape
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_SingleChannelComponent
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_FlipbookRows
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_FlipbookColumns
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_IgnorePngGamma
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_CookieMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_FilterMode
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_Aniso
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_MipBias
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_WrapU
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_WrapV
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_WrapW
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_NormalMap
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_TextureFormat
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_MaxTextureSize
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_Lightmap
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_CompressionQuality
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_LinearTexture
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_GrayScaleToAlpha
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_RGBM
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_CubemapConvolutionSteps
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_CubemapConvolutionExponent
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_MaxTextureSizeSet
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_CompressionQualitySet
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_TextureFormatSet
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureImporterSettings.m_ApplyGammaDecoding
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.size
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Name
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Pivot.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Pivot.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Rect.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Rect.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Rect.width
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_Rect.height
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].m_SpriteID
+    value: 84ee16bbfc14f7e4b92757b1caf6df41
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].uvTransform.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].uvTransform.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].spritePosition.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SingleSpriteImportData.Array.data[0].spritePosition.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_MultiSpriteImportData.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.size
+    value: 15
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Name
+    value: Foreground
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Rect.x
+    value: 1807
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Rect.y
+    value: 210
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Rect.width
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_Rect.height
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].m_SpriteID
+    value: 8d2ca8c3327fa284897d4feee55521ec
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].uvTransform.x
+    value: 1807
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].uvTransform.y
+    value: 210
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].spritePosition.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[0].spritePosition.y
+    value: 2592
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Rect.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Rect.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Rect.width
+    value: 216
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_Rect.height
+    value: 223
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].m_SpriteID
+    value: 413918de066f7c04e9a5444aefaf0a78
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].uvTransform.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].uvTransform.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].spritePosition.x
+    value: 256
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[1].spritePosition.y
+    value: 413
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Name
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Rect.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Rect.y
+    value: 235
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Rect.width
+    value: 216
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_Rect.height
+    value: 223
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].m_SpriteID
+    value: 3d9a6e3882fc7904883168586c1119ba
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].uvTransform.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].uvTransform.y
+    value: 235
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].spritePosition.x
+    value: 1004
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[2].spritePosition.y
+    value: 1143
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Rect.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Rect.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Rect.width
+    value: 235
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_Rect.height
+    value: 89
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].m_SpriteID
+    value: e83787a321f08e249b75607a4ac0e85c
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].uvTransform.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].uvTransform.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].spritePosition.x
+    value: 173
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[3].spritePosition.y
+    value: 716
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Name
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Rect.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Rect.y
+    value: 101
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Rect.width
+    value: 235
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_Rect.height
+    value: 89
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].m_SpriteID
+    value: ff93e25572acf66429c8b670f2d0f523
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].uvTransform.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].uvTransform.y
+    value: 101
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].spritePosition.x
+    value: 641
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[4].spritePosition.y
+    value: 1097
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Rect.x
+    value: 1213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Rect.y
+    value: 716
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Rect.width
+    value: 148
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_Rect.height
+    value: 213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].m_SpriteID
+    value: 8b70f1253703b604986af95c8bbbc229
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].uvTransform.x
+    value: 1213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].uvTransform.y
+    value: 716
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].spritePosition.x
+    value: 1077
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[5].spritePosition.y
+    value: 420
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Name
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Rect.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Rect.y
+    value: 466
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Rect.width
+    value: 148
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_Rect.height
+    value: 213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].m_SpriteID
+    value: 94539c5ceaeb7624c936a65c273cf99a
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].uvTransform.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].uvTransform.y
+    value: 466
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].spritePosition.x
+    value: 272
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[6].spritePosition.y
+    value: 1132
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Rect.x
+    value: 1213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Rect.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Rect.width
+    value: 203
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_Rect.height
+    value: 348
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].m_SpriteID
+    value: 33dc36922d06fa64f87600028e69e607
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].uvTransform.x
+    value: 1213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].uvTransform.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].spritePosition.x
+    value: 672
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[7].spritePosition.y
+    value: 416
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Name
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Rect.x
+    value: 1213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Rect.y
+    value: 360
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Rect.width
+    value: 203
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_Rect.height
+    value: 348
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].m_SpriteID
+    value: fdc19b1271c22b74db6a59eaf62e019c
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].uvTransform.x
+    value: 1213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].uvTransform.y
+    value: 360
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].spritePosition.x
+    value: 1014
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[8].spritePosition.y
+    value: 1757
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Rect.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Rect.y
+    value: 198
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Rect.width
+    value: 151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_Rect.height
+    value: 101
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].m_SpriteID
+    value: d9d68f89de2fe8c4aa795f8ecd7bc0e9
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].uvTransform.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].uvTransform.y
+    value: 198
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].spritePosition.x
+    value: 545
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[9].spritePosition.y
+    value: 715
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Name
+    value: FInal
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Rect.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Rect.y
+    value: 307
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Rect.width
+    value: 151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_Rect.height
+    value: 101
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].m_SpriteID
+    value: 0b4e52626be2ef541924052333ee5307
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].uvTransform.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].uvTransform.y
+    value: 307
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].spritePosition.x
+    value: 638
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[10].spritePosition.y
+    value: 1752
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Rect.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Rect.y
+    value: 687
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Rect.width
+    value: 191
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_Rect.height
+    value: 137
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].m_SpriteID
+    value: 2b7d9f0d272d8f142abb77ccdb9f1e44
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].uvTransform.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].uvTransform.y
+    value: 687
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].spritePosition.x
+    value: 1031
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[11].spritePosition.y
+    value: 716
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Name
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Rect.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Rect.y
+    value: 832
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Rect.width
+    value: 191
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_Rect.height
+    value: 137
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].m_SpriteID
+    value: b841b0a1403674546b625646ed49686b
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].uvTransform.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].uvTransform.y
+    value: 832
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].spritePosition.x
+    value: 147
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[12].spritePosition.y
+    value: 1774
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Name
+    value: Background
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Rect.x
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Rect.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Rect.width
+    value: 1201
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_Rect.height
+    value: 906
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].m_SpriteID
+    value: 79ee64e42b9b6e744ba537497e9f2d33
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].uvTransform.x
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].uvTransform.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].spritePosition.x
+    value: 120
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[13].spritePosition.y
+    value: 1035
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Name
+    value: Background_colour
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_OriginalName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Pivot.x
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Pivot.y
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Alignment
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Border.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Border.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Border.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Border.w
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_CustomData
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Rect.x
+    value: 1807
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Rect.y
+    value: 198
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Rect.width
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_Rect.height
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].m_SpriteID
+    value: af41235082fa2e34ca41fa095dea560e
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].spriteBone.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].spriteOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].vertices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].spritePhysicsOutline.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].indices.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].edges.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].tessellationDetail
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].uvTransform.x
+    value: 1807
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].uvTransform.y
+    value: 198
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].spritePosition.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayeredSpriteImportData.Array.data[14].spritePosition.y
+    value: 2588
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SpriteImportData.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_RigSpriteImportData.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SharedRigSpriteImportData.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_MosaicSpriteImportData.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.size
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_Name
+    value: DefaultTexturePlatform
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_Overridden
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_IgnorePlatformSupport
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_MaxTextureSize
+    value: 2048
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_ResizeAlgorithm
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_TextureFormat
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_TextureCompression
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_CompressionQuality
+    value: 50
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_ForceMaximumCompressionQuality_BC6H_BC7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_CrunchedCompression
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_AllowsAlphaSplitting
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[0].m_AndroidETC2FallbackOverride
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_Name
+    value: Standalone
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_Overridden
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_IgnorePlatformSupport
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_MaxTextureSize
+    value: 2048
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_ResizeAlgorithm
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_TextureFormat
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_TextureCompression
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_CompressionQuality
+    value: 50
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_ForceMaximumCompressionQuality_BC6H_BC7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_CrunchedCompression
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_AllowsAlphaSplitting
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[1].m_AndroidETC2FallbackOverride
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_Name
+    value: Android
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_Overridden
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_IgnorePlatformSupport
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_MaxTextureSize
+    value: 2048
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_ResizeAlgorithm
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_TextureFormat
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_TextureCompression
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_CompressionQuality
+    value: 50
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_ForceMaximumCompressionQuality_BC6H_BC7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_CrunchedCompression
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_AllowsAlphaSplitting
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[2].m_AndroidETC2FallbackOverride
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_Name
+    value: iPhone
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_Overridden
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_IgnorePlatformSupport
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_MaxTextureSize
+    value: 2048
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_ResizeAlgorithm
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_TextureFormat
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_TextureCompression
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_CompressionQuality
+    value: 50
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_ForceMaximumCompressionQuality_BC6H_BC7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_CrunchedCompression
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_AllowsAlphaSplitting
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettings.Array.data[3].m_AndroidETC2FallbackOverride
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_MosaicLayers
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_CharacterMode
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_DocumentPivot.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_DocumentPivot.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_DocumentAlignment
+    value: 7
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_ImportHiddenLayers
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_LayerMappingOption
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_GeneratePhysicsShape
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PaperDollMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_KeepDupilcateSpriteName
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_GenerateTileAssets
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TilePaletteCellLayout
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TilePaletteHexagonLayout
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TilePaletteCellSize.x
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TilePaletteCellSize.y
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TilePaletteCellSize.z
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TilePaletteCellSizing
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TransparencySortMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TransparencySortAxis.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TransparencySortAxis.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TransparencySortAxis.z
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TileTemplate
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_Padding
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SpriteSizeExpand
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SkeletonAssetReferenceID
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_Pipeline
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PipelineVersion
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SpritePackingTag
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_ResliceFromLayer
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PSDLayerImportSetting.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.size
+    value: 22
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_Name
+    value: Foreground
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_SpriteName
+    value: Foreground
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_ParentIndex
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_SpriteID
+    value: 8d2ca8c3327fa284897d4feee55521ec
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_LayerID
+    value: 38
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_MosaicPosition.x
+    value: 1807
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_MosaicPosition.y
+    value: 210
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[0].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_Name
+    value: Objects
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_SpriteName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_IsGroup
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_ParentIndex
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_SpriteID
+    value: f7c7135edfcf15d4fb3522d3dfb2c5af
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_LayerID
+    value: 10
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_MosaicPosition.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_MosaicPosition.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_IsImported
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[1].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_Name
+    value: Object 6
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_SpriteName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_IsGroup
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_ParentIndex
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_SpriteID
+    value: f608a8f6325b1814985d415bcb75278d
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_LayerID
+    value: 27
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_MosaicPosition.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_MosaicPosition.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_IsImported
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[2].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_SpriteName
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_ParentIndex
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_SpriteID
+    value: 413918de066f7c04e9a5444aefaf0a78
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_LayerID
+    value: 35
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_MosaicPosition.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_MosaicPosition.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[3].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_Name
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_SpriteName
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_ParentIndex
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_SpriteID
+    value: 3d9a6e3882fc7904883168586c1119ba
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_LayerID
+    value: 29
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_MosaicPosition.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_MosaicPosition.y
+    value: 235
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[4].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_Name
+    value: Object5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_SpriteName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_IsGroup
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_ParentIndex
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_SpriteID
+    value: e6d8f5ba4d84ace4aa7ff84e47727f13
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_LayerID
+    value: 22
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_MosaicPosition.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_MosaicPosition.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_IsImported
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[5].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_SpriteName
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_ParentIndex
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_SpriteID
+    value: e83787a321f08e249b75607a4ac0e85c
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_LayerID
+    value: 37
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_MosaicPosition.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_MosaicPosition.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[6].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_Name
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_SpriteName
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_ParentIndex
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_SpriteID
+    value: ff93e25572acf66429c8b670f2d0f523
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_LayerID
+    value: 21
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_MosaicPosition.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_MosaicPosition.y
+    value: 101
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[7].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_Name
+    value: Object4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_SpriteName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_IsGroup
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_ParentIndex
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_SpriteID
+    value: 34ee94bfd86bdf14eaf7c2175e5a45ee
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_LayerID
+    value: 24
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_MosaicPosition.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_MosaicPosition.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_IsImported
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[8].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_SpriteName
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_ParentIndex
+    value: 8
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_SpriteID
+    value: 8b70f1253703b604986af95c8bbbc229
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_LayerID
+    value: 36
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_MosaicPosition.x
+    value: 1213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_MosaicPosition.y
+    value: 716
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[9].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_Name
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_SpriteName
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_ParentIndex
+    value: 8
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_SpriteID
+    value: 94539c5ceaeb7624c936a65c273cf99a
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_LayerID
+    value: 26
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_MosaicPosition.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_MosaicPosition.y
+    value: 466
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[10].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_Name
+    value: Object3
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_SpriteName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_IsGroup
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_ParentIndex
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_SpriteID
+    value: e5cbcfdcb6001854499a27c1898be52b
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_LayerID
+    value: 19
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_MosaicPosition.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_MosaicPosition.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_IsImported
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[11].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_SpriteName
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_ParentIndex
+    value: 11
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_SpriteID
+    value: 33dc36922d06fa64f87600028e69e607
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_LayerID
+    value: 34
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_MosaicPosition.x
+    value: 1213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_MosaicPosition.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[12].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_Name
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_SpriteName
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_ParentIndex
+    value: 11
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_SpriteID
+    value: fdc19b1271c22b74db6a59eaf62e019c
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_LayerID
+    value: 18
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_MosaicPosition.x
+    value: 1213
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_MosaicPosition.y
+    value: 360
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[13].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_Name
+    value: Object2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_SpriteName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_IsGroup
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_ParentIndex
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_SpriteID
+    value: a41155110c5ee3349b8c154acd17567d
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_LayerID
+    value: 15
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_MosaicPosition.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_MosaicPosition.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_IsImported
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[14].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_SpriteName
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_ParentIndex
+    value: 14
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_SpriteID
+    value: d9d68f89de2fe8c4aa795f8ecd7bc0e9
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_LayerID
+    value: 31
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_MosaicPosition.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_MosaicPosition.y
+    value: 198
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[15].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_Name
+    value: FInal
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_SpriteName
+    value: FInal
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_ParentIndex
+    value: 14
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_SpriteID
+    value: 0b4e52626be2ef541924052333ee5307
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_LayerID
+    value: 17
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_MosaicPosition.x
+    value: 1648
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_MosaicPosition.y
+    value: 307
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[16].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_Name
+    value: Object1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_SpriteName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_IsGroup
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_ParentIndex
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_SpriteID
+    value: e157acae372c5cc40aa8610ecf05ba9f
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_LayerID
+    value: 12
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_MosaicPosition.x
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_MosaicPosition.y
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_IsImported
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[17].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_Name
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_SpriteName
+    value: Start
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_ParentIndex
+    value: 17
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_SpriteID
+    value: 2b7d9f0d272d8f142abb77ccdb9f1e44
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_LayerID
+    value: 30
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_MosaicPosition.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_MosaicPosition.y
+    value: 687
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[18].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_Name
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_SpriteName
+    value: Final
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_ParentIndex
+    value: 17
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_SpriteID
+    value: b841b0a1403674546b625646ed49686b
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_LayerID
+    value: 14
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_MosaicPosition.x
+    value: 1424
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_MosaicPosition.y
+    value: 832
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[19].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_Name
+    value: Background
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_SpriteName
+    value: Background
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_ParentIndex
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_SpriteID
+    value: 79ee64e42b9b6e744ba537497e9f2d33
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_LayerID
+    value: 9
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_MosaicPosition.x
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_MosaicPosition.y
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[20].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_Name
+    value: Background_colour
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_SpriteName
+    value: Background_colour
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_IsGroup
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_ParentIndex
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_SpriteID
+    value: af41235082fa2e34ca41fa095dea560e
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_LayerID
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_MosaicPosition.x
+    value: 1807
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_MosaicPosition.y
+    value: 198
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_Flatten
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_IsImported
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PsdLayers.Array.data[21].m_IsVisible
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_MosaicPSDLayers.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_RigPSDLayers.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SharedRigPSDLayers.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_ImportFileNodeState
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PlatformSettingsDirtyTick
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SpriteSizeExpandChanged
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_GenerateGOHierarchy
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_TextureAssetName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_PrefabAssetName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SpriteLibAssetName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SkeletonAssetName
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_SecondarySpriteTextures.Array.size
+    value: 0
+    objectReference: {fileID: 0}
+  m_ExcludedProperties: []
+  m_CoupledType:
+    m_NativeTypeID: 0
+    m_ManagedTypePPtr: {fileID: 0}
+    m_ManagedTypeFallback: 
+  m_CoupledProperties: []

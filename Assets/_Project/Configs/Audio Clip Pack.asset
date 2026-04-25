@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c744d1673f9db248af80bf9e653c7d2, type: 3}
+  m_Name: Audio Clip Pack
+  m_EditorClassIdentifier: 
+  _entries:
+  - _name: ui/click
+    _audioClip: {fileID: 8300000, guid: a9f169210246a6547a2f78f331ec8aae, type: 3}
+    _id: c1aac98b-c950-44bc-86d8-1b4f94fca71f
+  - _name: gameplay/piece pickup
+    _audioClip: {fileID: 8300000, guid: 62164476aeb9fe3439823f784f281125, type: 3}
+    _id: e0c0dc3b-d6bc-4592-ac9e-d57ff3eee5f8
+  - _name: gameplay/piece placed
+    _audioClip: {fileID: 8300000, guid: 28a2b9372617da3489b34ecdb16e6da5, type: 3}
+    _id: d4c65c6c-2a63-4557-bc26-d1ebccd8d66d
+  - _name: gameplay/level complete
+    _audioClip: {fileID: 8300000, guid: 2d2bc24309414cc48acb4712898a7579, type: 3}
+    _id: 23ac4078-5426-4d3d-83a2-c10968936a7c

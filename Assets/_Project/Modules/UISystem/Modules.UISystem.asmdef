@@ -1,0 +1,21 @@
+{
+    "name": "Modules.UISystem",
+    "rootNamespace": "Modules.UISystem",
+    "references": [
+        "DOTween.Modules",
+        "Zenject",
+        "UniTask",
+        "UniTask.Addressables",
+        "Unity.ResourceManager",
+        "Unity.Addressables"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

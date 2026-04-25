@@ -1,0 +1,17 @@
+{
+    "name": "Modules.Segmentation.Core",
+    "rootNamespace": "Modules.Segmentation.Core",
+    "references": [
+        "Zenject",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

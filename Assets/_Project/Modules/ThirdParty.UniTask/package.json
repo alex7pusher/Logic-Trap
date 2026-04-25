@@ -1,0 +1,17 @@
+{
+  "name": "com.modules.third-party.unitask",
+  "displayName": "ThirdParty.UniTask",
+  "version": "2.5.10",
+  "description": "Provides an efficient async/await integration to Unity.",
+  "hideInEditor": false,
+  "unity": "2018.4",
+  "keywords": [
+    "async/await",
+    "async",
+    "Task",
+    "UniTask"
+  ],
+  "author": {
+    "name": ""
+  }
+}

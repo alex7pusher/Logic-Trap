@@ -1,0 +1,12 @@
+{
+  "name": "com.modules.app-version",
+  "displayName": "ApplicationVersioning",
+  "version": "1.0.0",
+  "description": "App Version",
+  "hideInEditor": false,
+  "keywords": [],
+  "dependencies": {},
+  "author": {
+    "name": ""
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "com.modules.analytics.appmetrica",
+  "displayName": "Analytics.AppMetrica",
+  "version": "1.1.1",
+  "description": "Analytics adapter for AppMetrica",
+  "hideInEditor": false,
+  "keywords": [
+    "analytics",
+    "AppMetrica"
+  ],
+  "author": {
+    "name": ""
+  },
+  "dependencies": {
+    "com.modules.analytics.core": "1.1.1",
+    "com.modules.third-party.appmetrica.analytics": "6.3.0",
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  }
+}

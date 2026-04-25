@@ -1,0 +1,5 @@
+<linker>
+    <assembly fullname="UnityEngine">
+        <type fullname="UnityEngine.AudioListener" preserve="all"/>
+    </assembly>
+</linker>

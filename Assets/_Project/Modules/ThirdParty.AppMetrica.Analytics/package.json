@@ -1,0 +1,28 @@
+{
+  "name": "com.modules.third-party.appmetrica.analytics",
+  "version": "6.3.0",
+  "displayName": "ThirdParty.AppMetrica",
+  "description": "A Unity plugin for AppMetrica. AppMetrica is an end-to-end app analytics and marketing tool that works for Android and iOS.",
+  "changelogUrl": "https://appmetrica.io/docs/en/sdk/unity/changelog",
+  "documentationUrl": "https://appmetrica.io/docs/en/sdk/unity/analytics/quick-start",
+  "license": "See LICENSE.md file",
+  "licensesUrl": "LICENSE.md",
+  "readme": "README.md",
+  "unity": "2018.3",
+  "author": {
+    "name": ""
+  },
+  "keywords": [
+    "appmetrica",
+    "analytics",
+    "android",
+    "ios",
+    "crash",
+    "revenue",
+    "adrevenue",
+    "ecommerce"
+  ],
+  "dependencies": {
+      "com.modules.third-party.external-dependency-manager": "1.2.183"
+  }
+}

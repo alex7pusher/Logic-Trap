@@ -1,0 +1,12 @@
+{
+  "name": "com.modules.app-events",
+  "displayName": "ApplicationEvents",
+  "version": "1.0.0",
+  "description": "Application Status Events",
+  "hideInEditor": false,
+  "keywords": [],
+  "dependencies": {},
+  "author": {
+    "name": ""
+  }
+}

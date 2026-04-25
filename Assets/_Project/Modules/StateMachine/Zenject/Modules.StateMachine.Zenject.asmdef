@@ -1,0 +1,19 @@
+{
+    "name": "Modules.StateMachine.Zenject",
+    "rootNamespace": "Modules.StateMachine.Zenject",
+    "references": [
+        "Modules.StateMachine",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "ZENJECT"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

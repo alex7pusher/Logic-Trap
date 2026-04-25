@@ -1,0 +1,19 @@
+{
+    "name": "Modules.Ads.Applovin",
+    "rootNamespace": "Modules.Ads.Applovin",
+    "references": [
+        "Modules.Ads",
+        "MaxSdk.Scripts",
+        "Zenject",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

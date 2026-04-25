@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a43ef0710d16be4f9f48293bd1de44f, type: 3}
+  m_Name: FlowerTypesConfig
+  m_EditorClassIdentifier: SeekAndSort.Runtime::SeekAndSort.Runtime.Gameplay.Management.PiecePlacers.FlowerShelfPlacer.FlowerTypesConfig
+  _types:
+  - _flowerTypeId: 1
+    _flowerSprite: {fileID: 21300000, guid: 5e12091ca4b685044bcfd12231ab66f4, type: 3}
+    _bouquetSprite: {fileID: 21300000, guid: 6e8b434f32d9dac478423788a7ef02c6, type: 3}
+  - _flowerTypeId: 2
+    _flowerSprite: {fileID: 21300000, guid: 6ebc4ffeb39deaa43a1b37d4f5284c3a, type: 3}
+    _bouquetSprite: {fileID: 21300000, guid: 76628d8148d9eb947bcaa5279bfc9a0e, type: 3}
+  - _flowerTypeId: 3
+    _flowerSprite: {fileID: 21300000, guid: bf0eb635d2996584dbfa0fdf58b6a250, type: 3}
+    _bouquetSprite: {fileID: 21300000, guid: 077118f1bfebc2146b17e7778e9b9429, type: 3}
+  - _flowerTypeId: 4
+    _flowerSprite: {fileID: 21300000, guid: 31dab9d7399cd4748bad4c1759d287eb, type: 3}
+    _bouquetSprite: {fileID: 21300000, guid: b2a44c5c2b87a3c49958e7069fa7aafb, type: 3}
+  - _flowerTypeId: 5
+    _flowerSprite: {fileID: 21300000, guid: cbb55f1a462b7b348bed78b814fc16f3, type: 3}
+    _bouquetSprite: {fileID: 21300000, guid: 916b79e98be3cb946a5e9d4afc201a32, type: 3}
+  - _flowerTypeId: 6
+    _flowerSprite: {fileID: 21300000, guid: 20be0d58ae8d7414480878545abd7d25, type: 3}
+    _bouquetSprite: {fileID: 21300000, guid: 18201ebb8a4502d4fb86f8280f954717, type: 3}

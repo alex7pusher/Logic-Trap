@@ -1,0 +1,12 @@
+{
+  "name": "com.modules.persistence",
+  "displayName": "Persistence",
+  "version": "1.0.0",
+  "description": "Persistence",
+  "hideInEditor": false,
+  "keywords": [],
+  "dependencies": {},
+  "author": {
+    "name": ""
+  }
+}

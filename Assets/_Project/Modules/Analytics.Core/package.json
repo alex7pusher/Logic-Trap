@@ -1,0 +1,14 @@
+{
+  "name": "com.modules.analytics.core",
+  "displayName": "Analytics.Core",
+  "version": "1.1.2",
+  "description": "Core analytics package",
+  "hideInEditor": false,
+  "keywords": [
+    "analytics",
+    "core"
+  ],
+  "author": {
+    "name": ""
+  }
+}

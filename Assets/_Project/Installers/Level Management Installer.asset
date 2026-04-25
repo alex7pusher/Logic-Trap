@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8803d53bd0f4016b21cf92638c38f65, type: 3}
+  m_Name: Level Management Installer
+  m_EditorClassIdentifier: 
+  _levelSequenceCollection: {fileID: 11400000, guid: e623f6fe0d6f6034ebf33301c0b440c1, type: 2}

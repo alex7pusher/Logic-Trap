@@ -1,0 +1,19 @@
+{
+    "name": "Modules.Mediator.Zenject",
+    "rootNamespace": "Modules.Mediator.Zenject",
+    "references": [
+        "Modules.Mediator",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "ZENJECT"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

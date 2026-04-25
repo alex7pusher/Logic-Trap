@@ -1,0 +1,22 @@
+{
+    "name": "Modules.Segmentation.Unity",
+    "rootNamespace": "Modules.Segmentation.Unity",
+    "references": [
+        "GUID:87f77d19980ca4d4f9f72fd927aad4d6",
+        "GUID:0d8beb7f090555447a6cf5ce9e54dbb4",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:9d6c7830d9ab746a7a12f144bdeeee7c",
+        "GUID:5540e30183c82e84b954c033c388e06c",
+        "GUID:fe25561d224ed4743af4c60938a59d0b",
+        "GUID:70ea675efa2644cef98c7ece24158333"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "com.modules.app-core",
+  "displayName": "AppCore",
+  "version": "1.0.1",
+  "description": "Application Core",
+  "hideInEditor": false,
+  "keywords": [],
+  "dependencies": {
+    "com.modules.state-machine": "1.0.0",
+    "com.modules.third-party.unitask": "2.5.10"
+  },
+  "author": {
+    "name": ""
+  }
+}

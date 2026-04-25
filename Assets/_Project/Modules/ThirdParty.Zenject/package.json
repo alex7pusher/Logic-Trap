@@ -1,0 +1,17 @@
+{
+  "name": "com.modules.third-party.zenject",
+  "displayName": "ThirdParty.Zenject",
+  "version": "9.2.0",
+  "description": "Dependency Injection Framework for Unity3D",
+  "hideInEditor": false,
+  "unity": "2019.3",
+  "keywords": [
+    "zenject",
+    "extenject",
+    "dependency injection",
+    "di"
+  ],
+  "author": {
+    "name": ""
+  }
+}

@@ -1,0 +1,19 @@
+{
+    "name": "Modules.Analytics.Core.Zenject",
+    "rootNamespace": "Modules.Analytics.Core.Zenject",
+    "references": [
+        "Modules.Analytics.Core",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "ZENJECT"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

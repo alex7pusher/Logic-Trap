@@ -1,0 +1,19 @@
+{
+    "name": "Modules.ApplicationEvents.Zenject",
+    "rootNamespace": "Modules.ApplicationEvents.Zenject",
+    "references": [
+        "Modules.ApplicationEvents",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "ZENJECT"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

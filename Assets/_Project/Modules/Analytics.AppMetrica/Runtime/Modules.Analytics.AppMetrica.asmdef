@@ -1,0 +1,19 @@
+{
+    "name": "Modules.Analytics.AppMetrica",
+    "rootNamespace": "Modules.Analytics.AppMetrica",
+    "references": [
+        "Modules.Analytics.Core",
+        "AppMetrica"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "APPMETRICA"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

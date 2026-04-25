@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6401150587319195752
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2458583589181189627}
+  - component: {fileID: 8664258467052995740}
+  - component: {fileID: -1509483761460509272}
+  m_Layer: 0
+  m_Name: ProjectContext
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2458583589181189627
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6401150587319195752}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8664258467052995740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6401150587319195752}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4e6589720da476459dc6dd71624b071, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _scriptableObjectInstallers:
+  - {fileID: 11400000, guid: 8242577aa2d7ff746935f61d1a562dfe, type: 2}
+  - {fileID: 11400000, guid: 96cc9b69a9e6d8c468a1d4a08a1b72b8, type: 2}
+  - {fileID: 11400000, guid: f84a92dbcea45b647bba86a8d3135a27, type: 2}
+  - {fileID: 11400000, guid: ce0d251060cd69f408ab6fb69c825217, type: 2}
+  - {fileID: 11400000, guid: 3fcf7ec3002558345a9e2e46bf2a5128, type: 2}
+  - {fileID: 11400000, guid: 522b1f427f44072468ed226fff245f2d, type: 2}
+  - {fileID: 11400000, guid: 7eec2cd785cacd64fafbe69dc97c81a9, type: 2}
+  - {fileID: 11400000, guid: 5c15c915be5264241a02b0c7ed2aa91d, type: 2}
+  - {fileID: 11400000, guid: 0cb3332d70319df4ab5d0a9a1e9fc4ed, type: 2}
+  - {fileID: 11400000, guid: fa8984b793b95d044bba08f24b06a8aa, type: 2}
+  - {fileID: 11400000, guid: 93e218a600eb01945b6dc50eb23d7f94, type: 2}
+  - {fileID: 11400000, guid: 5dd28b7b83fb39b4d815540c8d7b8e21, type: 2}
+  - {fileID: 11400000, guid: 3efe9c53718a343439f8bd93a75ff12e, type: 2}
+  _monoInstallers:
+  - {fileID: -1509483761460509272}
+  _installerPrefabs: []
+  _parentNewObjectsUnderContext: 1
+  _editorReflectionBakingCoverageMode: 0
+  _buildsReflectionBakingCoverageMode: 0
+  _settings:
+    _ensureDeterministicDestructionOrderOnApplicationQuit: 0
+    _displayWarningWhenResolvingDuringInstall: 1
+    _validationRootResolveMethod: 0
+    _validationErrorResponse: 0
+    _signalSettings:
+      _defaultSyncMode: 0
+      _missingHandlerDefaultResponse: 2
+      _requireStrictUnsubscribe: 0
+      _defaultAsyncTickPriority: 1
+--- !u!114 &-1509483761460509272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6401150587319195752}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f1a461dfb8e6f14f91cd135606fbaa2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

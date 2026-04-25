@@ -1,0 +1,21 @@
+{
+    "name": "Modules.AppCore.Zenject",
+    "rootNamespace": "Modules.AppCore.Zenject",
+    "references": [
+        "Modules.AppCore",
+        "Modules.StateMachine",
+        "UniTask",
+        "Zenject"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "ZENJECT"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

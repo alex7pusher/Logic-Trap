@@ -1,0 +1,17 @@
+{
+  "name": "com.modules.mediator",
+  "displayName": "Mediator",
+  "version": "1.0.0",
+  "description": "Mediator",
+  "hideInEditor": false,
+  "keywords": [
+    "mediator",
+    "CQRS"
+  ],
+  "dependencies": {
+    "com.modules.third-party.unitask": "2.5.10"
+  },
+  "author": {
+    "name": ""
+  }
+}

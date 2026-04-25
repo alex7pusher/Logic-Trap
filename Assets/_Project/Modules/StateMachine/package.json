@@ -1,0 +1,16 @@
+{
+  "name": "com.modules.state-machine",
+  "displayName": "StateMachine",
+  "version": "1.0.0",
+  "description": "Generic State Machine",
+  "hideInEditor": false,
+  "keywords": [
+    "state machine"
+  ],
+  "dependencies": {
+    "com.modules.third-party.unitask": "2.5.10"
+  },
+  "author": {
+    "name": ""
+  }
+}
